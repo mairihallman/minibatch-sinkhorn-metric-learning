@@ -70,7 +70,7 @@ Raw outputs (embeddings, matrices, histories, full curves) are omitted for size.
 
 ## Limitations
 
-- The code is meant to be run on Linux. On macOS, the peak memory printed at the end of a run is about 1,000 times too high. I didn't test Windows because I don't like it.
+- The code is meant to be run on Linux. On macOS, the peak memory printed at the end of a run is 1024 times too high. I didn't test Windows because I don't like it.
 - Results probably won't match to the last digit on other hardware. GPU model, CUDA libraries and XLA flags all affect floating-point results.
 - I didn't save the commands I used to convert the pretrained word2vec, GloVe and fastText vectors to gensim's format. I wrote `src/convert_static_vectors.py` afterwards to do the same thing.
 - Two LMNN fits (FastText on DBpedia at 64 and 128) were restarted from intermediate iterates not included here ([`RUNNING.md`](RUNNING.md#2-baselines)).
