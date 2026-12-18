@@ -1,0 +1,60 @@
+# linux x86-64, CUDA 12. versions recorded from the environment the experiments ran in
+name: ot-ground-metrics
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11.15
+  - pip=26.0.1
+  - pip:
+      - --extra-index-url https://download.pytorch.org/whl/cu126
+      # numerics
+      - numpy==2.4.4
+      - scipy==1.17.0
+      - scikit-learn==1.8.0
+      - pandas==3.0.2
+      - joblib==1.5.3
+      - threadpoolctl==3.6.0
+      - jax[cuda12]==0.10.0
+      - jaxlib==0.10.0
+      - jax-cuda12-plugin==0.10.0
+      - jax-cuda12-pjrt==0.10.0
+      - jaxopt==0.8.5
+      - ott-jax==0.6.0
+      - optax==0.2.8
+      - lineax==0.1.0
+      - equinox==0.13.6
+      - jaxtyping==0.3.9
+      - ml-dtypes==0.5.4
+      - opt-einsum==3.4.0
+      - optuna==4.9.0
+      - torch==2.8.0+cu126
+      - triton==3.4.0
+      # cuda wheels shared by jax and torch
+      - nvidia-cublas-cu12==12.6.4.1
+      - nvidia-cuda-cccl-cu12==12.9.27
+      - nvidia-cuda-cupti-cu12==12.6.80
+      - nvidia-cuda-nvcc-cu12==12.9.86
+      - nvidia-cuda-nvrtc-cu12==12.6.77
+      - nvidia-cuda-runtime-cu12==12.6.77
+      - nvidia-cudnn-cu12==9.10.2.21
+      - nvidia-cufft-cu12==11.3.0.4
+      - nvidia-cufile-cu12==1.11.1.6
+      - nvidia-curand-cu12==10.3.7.77
+      - nvidia-cusolver-cu12==11.7.1.2
+      - nvidia-cusparse-cu12==12.5.4.2
+      - nvidia-cusparselt-cu12==0.7.1
+      - nvidia-nccl-cu12==2.27.3
+      - nvidia-nvjitlink-cu12==12.6.85
+      - nvidia-nvshmem-cu12==3.4.5
+      - nvidia-nvtx-cu12==12.6.77
+      # data and embeddings
+      - datasets==4.8.4
+      - pyarrow==23.0.1
+      - fsspec==2026.2.0
+      - gensim==4.4.0
+      - nltk==3.9.4
+      - sentence-transformers==5.5.1
+      - transformers==5.5.4
+      - tokenizers==0.22.2
+      - huggingface-hub==1.10.2
+      - safetensors==0.7.0

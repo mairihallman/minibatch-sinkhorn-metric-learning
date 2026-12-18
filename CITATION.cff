@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "If you use this code or these results, please use the citation below."
+title: "Supervised Linear Metric Learning for Text Embeddings with Minibatch Sinkhorn Divergences"
+type: software
+authors:
+  - family-names: Hallman
+    given-names: Mairi
+license: Apache-2.0
